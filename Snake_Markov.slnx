@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="Common/Common.csproj" />
+  <Project Path="SnakeWPF/SnakeWPF.csproj" />
   <Project Path="Snake_Markov/Snake_Markov.csproj" />
 </Solution>
