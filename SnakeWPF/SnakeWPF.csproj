@@ -127,6 +127,7 @@
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>
+    <Resource Include="Image\Apple.png" />
     <Content Include="Image\background.jpg" />
     <Resource Include="Image\background_3.jpg" />
     <Resource Include="Image\background_2.png" />
